@@ -127,6 +127,8 @@ export AWS_SECRET_ACCESS_KEY=<AWS_SECRET_ACCESS_KEY>
    - AWS_DEFAULT_REGION
    - ECR_REPO
 
+# Testing CI/CD pipeline trigger 🚀
+
     
 
 
